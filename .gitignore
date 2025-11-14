@@ -1,0 +1,19 @@
+# Rust/Cargo
+/target/
+# If you want to check in Cargo.lock for binaries, remove this line
+# Cargo.lock
+
+# build artifacts
+**/*.rmeta
+*.rlib
+
+# IDE files
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Flycheck output
+target/flycheck0/
+/target
